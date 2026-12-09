@@ -1,20 +1,20 @@
 {
-  "name": "replm",
-  "package": "replm",
-  "version": "1.0.0",
-  "title": "مكتبة replm — مكتبة replm للغة APL للغة APL",
-  "description": "مكتبة replm للغة APL. كلمات عربية للغة APL تلف حزمة replm.",
-  "entry": "replm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "replm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "replm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-replm"
+ "name": "replm",
+ "package": "replm",
+ "version": "1.0.0",
+ "title": "مكتبة replm للغة APL",
+ "description": "مكتبة replm للغة APL. كلمات عربية للغة APL تلف حزمة replm.",
+ "entry": "replm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "replm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "replm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-replm"
 }
